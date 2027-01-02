@@ -30,4 +30,4 @@ Pick a video, choose 720p or 1080p, optionally split it into 30-, 60-, or 90-sec
 
 ## Findings
 
-I A/B tested the processed output on WhatsApp Status against posting the originals directly. The visible quality difference was too small to justify shipping MintClip as a product, since WhatsApp re-encodes every uploaded video anyway. In other words, this was a big ol waste of time
+I A/B tested the processed output on WhatsApp Status against posting the originals directly. The visible quality difference was too small to justify shipping MintClip as a product, since WhatsApp re-encodes every uploaded video anyway. I found out, upon further research that i would need Whatsapp's API to fix the quality issue. In other words, this was a big ol waste of time
